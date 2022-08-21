@@ -5,7 +5,7 @@
       </a>
       <ul>
          <li>
-            <a href="/Анатомия/subpage-1">
+            <a href="/zhichkin/dajet/wiki/Анатомия/subpage-1">
             Sub page 1
             </a>
          </li>
